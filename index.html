@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Northstar helps teams plan, collaborate, and deliver better work.">
+  <title>Northstar — Work beautifully, together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Northstar home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span>Northstar</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#product">Product</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#resources">Resources</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="login-link" href="#">Log in</a>
+        <a class="button button-small" href="#">Get started</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Built for modern teams
+          </div>
+          <h1>Turn your big ideas into <span>great work.</span></h1>
+          <p class="hero-text">Plan projects, move faster, and keep everyone aligned in one beautifully simple workspace.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#">Start for free <span aria-hidden="true">→</span></a>
+            <a class="text-button" href="#product">
+              <span class="play-icon" aria-hidden="true">▶</span>
+              Watch overview
+            </a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatars" aria-label="Customer avatars">
+              <span class="avatar avatar-one">M</span>
+              <span class="avatar avatar-two">J</span>
+              <span class="avatar avatar-three">A</span>
+              <span class="avatar avatar-four">L</span>
+            </div>
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>Trusted by 12,000+ teams</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" id="product" aria-label="Northstar project dashboard preview">
+          <div class="dashboard">
+            <aside class="dashboard-sidebar">
+              <div class="mini-brand">
+                <span class="mini-brand-mark"></span>
+              </div>
+              <div class="sidebar-icons">
+                <span class="sidebar-icon active"></span>
+                <span class="sidebar-icon"></span>
+                <span class="sidebar-icon"></span>
+                <span class="sidebar-icon"></span>
+              </div>
+              <span class="sidebar-avatar">K</span>
+            </aside>
+
+            <div class="dashboard-main">
+              <div class="dashboard-header">
+                <div>
+                  <p class="dashboard-label">Workspace</p>
+                  <h2>Website redesign</h2>
+                </div>
+                <div class="header-actions">
+                  <button type="button" aria-label="Search">⌕</button>
+                  <button type="button" aria-label="Notifications">♢</button>
+                  <span class="header-avatar">K</span>
+                </div>
+              </div>
+
+              <div class="board-tabs">
+                <button class="tab active" type="button">Board</button>
+                <button class="tab" type="button">Timeline</button>
+                <button class="tab" type="button">Files</button>
+              </div>
+
+              <div class="board">
+                <section class="board-column">
+                  <div class="column-heading">
+                    <h3><span class="status-dot gray"></span>To do <b>3</b></h3>
+                    <button type="button" aria-label="Add task">+</button>
+                  </div>
+                  <article class="task-card">
+                    <span class="task-tag tag-purple">Design</span>
+                    <h4>Explore homepage concepts</h4>
+                    <div class="task-meta">
+                      <span>☰ 4</span>
+                      <span class="task-avatar purple">M</span>
+                    </div>
+                  </article>
+                  <article class="task-card">
+                    <span class="task-tag tag-blue">Research</span>
+                    <h4>Review competitor pages</h4>
+                    <div class="task-meta">
+                      <span>◷ Sep 24</span>
+                      <span class="task-avatar blue">J</span>
+                    </div>
+                  </article>
+                  <article class="task-card ghost-card" aria-hidden="true"></article>
+                </section>
+
+                <section class="board-column">
+                  <div class="column-heading">
+                    <h3><span class="status-dot orange"></span>In progress <b>2</b></h3>
+                    <button type="button" aria-label="Add task">+</button>
+                  </div>
+                  <article class="task-card featured-task">
+                    <span class="task-tag tag-green">Development</span>
+                    <h4>Build responsive components</h4>
+                    <div class="progress"><span></span></div>
+                    <div class="task-meta">
+                      <span>75%</span>
+                      <span class="task-avatar green">A</span>
+                    </div>
+                  </article>
+                  <article class="task-card">
+                    <span class="task-tag tag-pink">Content</span>
+                    <h4>Write launch messaging</h4>
+                    <div class="task-meta">
+                      <span>☰ 2</span>
+                      <span class="task-avatar pink">L</span>
+                    </div>
+                  </article>
+                </section>
+
+                <section class="board-column board-column-last">
+                  <div class="column-heading">
+                    <h3><span class="status-dot green"></span>Done <b>4</b></h3>
+                    <button type="button" aria-label="Add task">+</button>
+                  </div>
+                  <article class="task-card completed-card">
+                    <span class="task-tag tag-purple">Design</span>
+                    <h4>Finalize brand direction</h4>
+                    <div class="task-meta">
+                      <span>✓ Complete</span>
+                      <span class="task-avatar purple">M</span>
+                    </div>
+                  </article>
+                </section>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logo-strip" aria-label="Trusted companies">
+      <div class="container logo-row">
+        <p>Trusted by innovative teams at</p>
+        <div class="company-logo"><span class="logo-shape circle"></span>Arc</div>
+        <div class="company-logo"><span class="logo-shape square"></span>Vertex</div>
+        <div class="company-logo"><span class="logo-shape diamond"></span>Layers</div>
+        <div class="company-logo"><span class="logo-shape triangle"></span>Pulse</div>
+        <div class="company-logo"><span class="logo-shape rings"></span>Orbit</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
